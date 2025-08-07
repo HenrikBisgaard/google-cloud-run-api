@@ -1,11 +1,28 @@
 # Byte-compiled / optimized / DLL files
 __pycache__/
 *.pyc
+*.pyo
+*.pyd
 
 # Virtual environment
 venv/
-*.env
+.venv/
+env/
+*.env*
+!*.env.example
 
 # IDE / Editor specific
 .vscode/
+.idea/
 
+# OS-specific
+.DS_Store
+
+# Cloud Shell editor specific
+.codeoss/
+
+# Shell history
+.bash_history
+
+# Local git configuration
+.gitconfig

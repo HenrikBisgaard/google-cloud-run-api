@@ -1,3 +1,0 @@
-Starting background process...[INFO] 2025-08-07 10:47:14.629 AM -- [CoreAgent] Agent Server started on http://localhost:40341
-[INFO] 2025-08-07 10:47:14.633 AM -- [CoreAgent] Agent Card: http://localhost:40341/.well-known/agent.json
-[INFO] 2025-08-07 10:47:14.633 AM -- [CoreAgent] Press Ctrl+C to stop the server
